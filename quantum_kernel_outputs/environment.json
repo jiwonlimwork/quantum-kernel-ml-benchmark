@@ -1,0 +1,56 @@
+{
+  "python": "3.12.16",
+  "qiskit": "2.2.3",
+  "sklearn": "1.8.0",
+  "numpy": "2.3.5",
+  "seeds": [
+    7,
+    21,
+    42
+  ],
+  "training_sizes": [
+    60,
+    120,
+    240
+  ],
+  "qubits": [
+    2,
+    4,
+    6
+  ],
+  "feature_map_reps": 1,
+  "extension_reps": [
+    1,
+    2
+  ],
+  "extension_train_n": 240,
+  "extension_qubits": 4,
+  "pandas": "2.2.3",
+  "matplotlib": "3.10.8",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "angle_scale_grid": [
+    1.0,
+    0.5,
+    0.25,
+    0.1,
+    0.05,
+    0.02
+  ],
+  "C_grid": [
+    1.0,
+    0.1,
+    10.0,
+    100.0
+  ],
+  "gamma_grid": [
+    "scale",
+    0.01,
+    0.1,
+    1.0,
+    10.0
+  ],
+  "inner_folds": 3,
+  "tuning_method": "stratified inner CV; final outer-test quantum kernels computed in Qiskit",
+  "primary_metric": "ROC-AUC",
+  "execution": "CPU classical statevector simulation"
+}
